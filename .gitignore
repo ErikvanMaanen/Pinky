@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+credentials/
+sessions/
+*.log
+.cache/
+journal/
+inbox.md
+USER.md
+MEMORY.md
+HEARTBEAT.md
